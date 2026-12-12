@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Zane Crowell</title>
+<meta name="description" content="Zane Crowell: networking, cloud and programming.">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f2;--ink:#141414;--red:#d62d20;--blue:#1d4e9e;--yellow:#f2b705;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#f4f4f2;--blue:#4b7fd4;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Jost,Futura,system-ui,sans-serif}
+.wrap{max-width:760px;margin:auto;padding:0 24px}
+nav{display:flex;gap:32px;padding:24px 0;border-bottom:4px solid var(--ink)}
+a{color:inherit;text-underline-offset:4px}
+nav a{text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+header{padding:96px 0}
+h1{font-size:clamp(3rem,13vw,6rem);line-height:.95;margin:0}
+section{display:grid;grid-template-columns:180px 1fr;gap:12px 32px;padding:56px 0;border-top:4px solid var(--ink)}
+h2{margin:0;font-size:1.5rem;line-height:1.6}
+p{margin:0 0 12px}
+@media(max-width:600px){header{padding:56px 0}section{grid-template-columns:1fr}}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+h1.page{padding-top:0!important;font-size:clamp(2.5rem,10vw,4.5rem);padding:64px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="about.html" aria-current="page">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+<main>
+<div class="shapes" aria-hidden="true" style="margin:56px 0 24px"><i></i><i></i><i></i></div>
+<h1 class="page">About</h1>
+<section><h2>Intro</h2><div>
+<p>[Two or three sentences: who you are and what you do.]</p>
+</div></section>
+<section><h2>Skills</h2><div>
+<p>[Tools and technologies you can discuss in an interview.]</p>
+</div></section>
+<section><h2>Training</h2><div>
+<p>[Certifications, earned or in progress, with dates.]</p>
+</div></section>
+</main>
+<section><h2>Home</h2><div><p><a href="index.html">Zane Crowell</a></p></div></section>
+</div>
+</body>
+</html>
